@@ -1,0 +1,6 @@
+Pauli rotations, both projectors, spin reversal and commutator Gram exact
+criterion (pass, boundary) {(False, False): 377, (True, True): 30, (True, False): 218}
+four-terminal characteristic polynomial exact
+complex input/output gauges and spectator trace exact; adjoint control rejected
+weighted path vs triangle: exact charge rank for 10 cases incl. both excluded endpoints
+144 complex perturbations at the error cutoff; all 432 tested pairings violate (6)
